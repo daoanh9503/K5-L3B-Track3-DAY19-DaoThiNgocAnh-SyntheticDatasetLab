@@ -1,0 +1,39 @@
+{
+  "raw_file": "data/raw_runs.jsonl",
+  "raw_lines": 240,
+  "runs": 240,
+  "api_errors": 0,
+  "scored": 240,
+  "pass": 203,
+  "pass_rate": 0.8458,
+  "kept": 134,
+  "rejected": 106,
+  "reject_reasons": {
+    "duplicate": 69,
+    "truncated_no_answer": 24,
+    "number_reused": 6,
+    "wrong_value": 5,
+    "multiple_answer_lines": 2
+  },
+  "tasks": 60,
+  "tasks_all_pass": 40,
+  "tasks_all_fail": 3,
+  "tasks_mixed": 17,
+  "per_level": {
+    "1": {
+      "pass": 78,
+      "scored": 80,
+      "pass_rate": 0.975
+    },
+    "2": {
+      "pass": 61,
+      "scored": 80,
+      "pass_rate": 0.7625
+    },
+    "3": {
+      "pass": 64,
+      "scored": 80,
+      "pass_rate": 0.8
+    }
+  }
+}

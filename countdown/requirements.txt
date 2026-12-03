@@ -1,0 +1,2 @@
+requests
+truststore  # tuỳ chọn: dùng kho chứng chỉ của hệ điều hành khi có proxy/VPN

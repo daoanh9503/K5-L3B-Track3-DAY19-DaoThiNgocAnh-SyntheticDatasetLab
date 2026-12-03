@@ -1,0 +1,282 @@
+  retry sau 10s (HTTP 503: [{
+  "error": {
+    "code": 503,
+    "message": "This model is current)
+  retry sau 10s (HTTP 503: [{
+  "error": {
+    "code": 503,
+    "message": "This model is current)
+  retry sau 10s (HTTP 503: [{
+  "error": {
+    "code": 503,
+    "message": "This model is current)
+  retry sau 10s (HTTP 503: [{
+  "error": {
+    "code": 503,
+    "message": "This model is current)
+  retry sau 10s (HTTP 503: [{
+  "error": {
+    "code": 503,
+    "message": "This model is current)
+  retry sau 10s (HTTP 503: [{
+  "error": {
+    "code": 503,
+    "message": "This model is current)
+  retry sau 10s (HTTP 503: [{
+  "error": {
+    "code": 503,
+    "message": "This model is current)
+  retry sau 10s (HTTP 503: [{
+  "error": {
+    "code": 503,
+    "message": "This model is current)
+  retry sau 10s (HTTP 503: [{
+  "error": {
+    "code": 503,
+    "message": "This model is current)
+  retry sau 10s (HTTP 503: [{
+  "error": {
+    "code": 503,
+    "message": "This model is current)
+seed=1000 L2 #0: ok
+seed=1000 L2 #1: ok
+seed=1000 L2 #2: ok
+seed=1000 L2 #3: ok
+seed=1001 L3 #0: ok
+seed=1001 L3 #1: ok
+seed=1001 L3 #2: ok
+seed=1001 L3 #3: ok
+seed=1002 L1 #0: ok
+seed=1002 L1 #1: ok
+seed=1002 L1 #2: ok
+seed=1002 L1 #3: ok
+seed=1003 L2 #0: ok
+seed=1003 L2 #1: ok
+seed=1003 L2 #2: ok
+seed=1003 L2 #3: ok
+seed=1004 L3 #0: ok
+seed=1004 L3 #1: ok
+seed=1004 L3 #2: ok
+seed=1004 L3 #3: ok
+seed=1005 L1 #0: ok
+seed=1005 L1 #1: ok
+seed=1005 L1 #2: ok
+seed=1005 L1 #3: ok
+seed=1006 L2 #0: ok
+seed=1006 L2 #1: ok
+seed=1006 L2 #2: ok
+seed=1006 L2 #3: ok
+seed=1007 L3 #0: ok
+seed=1007 L3 #1: ok
+seed=1007 L3 #2: ok
+seed=1007 L3 #3: ok
+seed=1008 L1 #0: ok
+seed=1008 L1 #1: ok
+seed=1008 L1 #2: ok
+seed=1008 L1 #3: ok
+seed=1009 L2 #0: ok
+seed=1009 L2 #1: ok
+seed=1009 L2 #2: ok
+seed=1009 L2 #3: ok
+seed=1010 L3 #0: ok
+seed=1010 L3 #1: ok
+seed=1010 L3 #2: ok
+seed=1010 L3 #3: ok
+seed=1011 L1 #0: ok
+seed=1011 L1 #1: ok
+seed=1011 L1 #2: ok
+seed=1011 L1 #3: ok
+seed=1012 L2 #0: ok
+seed=1012 L2 #1: ok
+seed=1012 L2 #2: ok
+seed=1012 L2 #3: ok
+seed=1013 L3 #0: ok
+seed=1013 L3 #1: ok
+seed=1013 L3 #2: ok
+seed=1013 L3 #3: ok
+seed=1014 L1 #0: ok
+seed=1014 L1 #1: ok
+seed=1014 L1 #2: ok
+seed=1014 L1 #3: ok
+seed=1015 L2 #0: ok
+seed=1015 L2 #1: ok
+seed=1015 L2 #2: ok
+seed=1015 L2 #3: ok
+seed=1016 L3 #0: ok
+seed=1016 L3 #1: ok
+seed=1016 L3 #2: ok
+seed=1016 L3 #3: ok
+seed=1017 L1 #0: ok
+seed=1017 L1 #1: ok
+seed=1017 L1 #2: ok
+seed=1017 L1 #3: ok
+seed=1018 L2 #0: ok
+seed=1018 L2 #1: ok
+seed=1018 L2 #2: ok
+seed=1018 L2 #3: ok
+seed=1019 L3 #0: ok
+seed=1019 L3 #1: ok
+seed=1019 L3 #2: ok
+seed=1019 L3 #3: ok
+seed=1020 L1 #0: ok
+seed=1020 L1 #1: ok
+seed=1020 L1 #2: ok
+seed=1020 L1 #3: ok
+seed=1021 L2 #0: ok
+seed=1021 L2 #1: ok
+seed=1021 L2 #2: ok
+seed=1021 L2 #3: ok
+seed=1022 L3 #0: ok
+seed=1022 L3 #1: ok
+seed=1022 L3 #2: ok
+seed=1022 L3 #3: ok
+seed=1023 L1 #0: ok
+seed=1023 L1 #1: ok
+seed=1023 L1 #2: ok
+seed=1023 L1 #3: ok
+seed=1024 L2 #0: ok
+seed=1024 L2 #1: ok
+seed=1024 L2 #2: ok
+seed=1024 L2 #3: ok
+seed=1025 L3 #0: ok
+seed=1025 L3 #1: ok
+seed=1025 L3 #2: ok
+seed=1025 L3 #3: ok
+seed=1026 L1 #0: ok
+seed=1026 L1 #1: ok
+seed=1026 L1 #2: ok
+seed=1026 L1 #3: ok
+seed=1027 L2 #0: ok
+seed=1027 L2 #1: ok
+seed=1027 L2 #2: ok
+seed=1027 L2 #3: ok
+seed=1028 L3 #0: ok
+seed=1028 L3 #1: ok
+seed=1028 L3 #2: ok
+seed=1028 L3 #3: ok
+seed=1029 L1 #0: ok
+seed=1029 L1 #1: ok
+seed=1029 L1 #2: ok
+seed=1029 L1 #3: ok
+seed=1030 L2 #0: ok
+seed=1030 L2 #1: ok
+seed=1030 L2 #2: ok
+seed=1030 L2 #3: ok
+seed=1031 L3 #0: ok
+seed=1031 L3 #1: ok
+seed=1031 L3 #2: ok
+seed=1031 L3 #3: ok
+seed=1032 L1 #0: ok
+seed=1032 L1 #1: ok
+seed=1032 L1 #2: ok
+seed=1032 L1 #3: ok
+seed=1033 L2 #0: ok
+seed=1033 L2 #1: ok
+seed=1033 L2 #2: ok
+seed=1033 L2 #3: ok
+seed=1034 L3 #0: ok
+seed=1034 L3 #1: ok
+seed=1034 L3 #2: ok
+seed=1034 L3 #3: ok
+seed=1035 L1 #0: ok
+seed=1035 L1 #1: ok
+seed=1035 L1 #2: ok
+seed=1035 L1 #3: ok
+seed=1036 L2 #0: ok
+seed=1036 L2 #1: ok
+seed=1036 L2 #2: ok
+seed=1036 L2 #3: ok
+seed=1037 L3 #0: ok
+seed=1037 L3 #1: ok
+seed=1037 L3 #2: ok
+seed=1037 L3 #3: ok
+seed=1038 L1 #0: ok
+seed=1038 L1 #1: ok
+seed=1038 L1 #2: ok
+seed=1038 L1 #3: ok
+seed=1039 L2 #0: ok
+seed=1039 L2 #1: ok
+seed=1039 L2 #2: ok
+seed=1039 L2 #3: ok
+seed=1040 L3 #0: ok
+seed=1040 L3 #1: ok
+seed=1040 L3 #2: ok
+seed=1040 L3 #3: ok
+seed=1041 L1 #0: ok
+seed=1041 L1 #1: ok
+seed=1041 L1 #2: ok
+seed=1041 L1 #3: ok
+seed=1042 L2 #0: ok
+seed=1042 L2 #1: ok
+seed=1042 L2 #2: ok
+seed=1042 L2 #3: ok
+seed=1043 L3 #0: ok
+seed=1043 L3 #1: ok
+seed=1043 L3 #2: ok
+seed=1043 L3 #3: ok
+seed=1044 L1 #0: ok
+seed=1044 L1 #1: ok
+seed=1044 L1 #2: ok
+seed=1044 L1 #3: ok
+seed=1045 L2 #0: ok
+seed=1045 L2 #1: ok
+seed=1045 L2 #2: ok
+seed=1045 L2 #3: ok
+seed=1046 L3 #0: ok
+seed=1046 L3 #1: ok
+seed=1046 L3 #2: ok
+seed=1046 L3 #3: ok
+seed=1047 L1 #0: ok
+seed=1047 L1 #1: ok
+seed=1047 L1 #2: ok
+seed=1047 L1 #3: ok
+seed=1048 L2 #0: ok
+seed=1048 L2 #1: ok
+seed=1048 L2 #2: ok
+seed=1048 L2 #3: ok
+seed=1049 L3 #0: ok
+seed=1049 L3 #1: ok
+seed=1049 L3 #2: ok
+seed=1049 L3 #3: ok
+seed=1050 L1 #0: ok
+seed=1050 L1 #1: ok
+seed=1050 L1 #2: ok
+seed=1050 L1 #3: ok
+seed=1051 L2 #0: ok
+seed=1051 L2 #1: ok
+seed=1051 L2 #2: ok
+seed=1051 L2 #3: ok
+seed=1052 L3 #0: ok
+seed=1052 L3 #1: ok
+seed=1052 L3 #2: ok
+seed=1052 L3 #3: ok
+seed=1053 L1 #0: ok
+seed=1053 L1 #1: ok
+seed=1053 L1 #2: ok
+seed=1053 L1 #3: ok
+seed=1054 L2 #0: ok
+seed=1054 L2 #1: ok
+seed=1054 L2 #2: ok
+seed=1054 L2 #3: ok
+seed=1055 L3 #0: ok
+seed=1055 L3 #1: ok
+seed=1055 L3 #2: ok
+seed=1055 L3 #3: ok
+seed=1056 L1 #0: ok
+seed=1056 L1 #1: ok
+seed=1056 L1 #2: ok
+seed=1056 L1 #3: ok
+seed=1057 L2 #0: ok
+seed=1057 L2 #1: ok
+seed=1057 L2 #2: ok
+seed=1057 L2 #3: ok
+seed=1058 L3 #0: ok
+seed=1058 L3 #1: ok
+seed=1058 L3 #2: ok
+seed=1058 L3 #3: ok
+seed=1059 L1 #0: ok
+seed=1059 L1 #1: ok
+seed=1059 L1 #2: ok
+seed=1059 L1 #3: ok
+
+Xong: 240 lượt mới ghi vào data\raw_runs.jsonl (0 lỗi API).

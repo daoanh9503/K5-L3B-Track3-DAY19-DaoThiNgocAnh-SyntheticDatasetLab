@@ -1,0 +1,35 @@
+{
+  "raw_file": "data/raw_baseline.jsonl",
+  "raw_lines": 240,
+  "runs": 240,
+  "api_errors": 0,
+  "scored": 240,
+  "pass": 0,
+  "pass_rate": 0.0,
+  "kept": 0,
+  "rejected": 240,
+  "reject_reasons": {
+    "wrong_value": 240
+  },
+  "tasks": 60,
+  "tasks_all_pass": 0,
+  "tasks_all_fail": 60,
+  "tasks_mixed": 0,
+  "per_level": {
+    "1": {
+      "pass": 0,
+      "scored": 80,
+      "pass_rate": 0.0
+    },
+    "2": {
+      "pass": 0,
+      "scored": 80,
+      "pass_rate": 0.0
+    },
+    "3": {
+      "pass": 0,
+      "scored": 80,
+      "pass_rate": 0.0
+    }
+  }
+}

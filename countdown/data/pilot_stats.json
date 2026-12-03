@@ -1,0 +1,37 @@
+{
+  "raw_file": "data/pilot_raw.jsonl",
+  "raw_lines": 12,
+  "runs": 12,
+  "api_errors": 0,
+  "scored": 12,
+  "pass": 9,
+  "pass_rate": 0.75,
+  "kept": 8,
+  "rejected": 4,
+  "reject_reasons": {
+    "wrong_value": 2,
+    "truncated_no_answer": 1,
+    "duplicate": 1
+  },
+  "tasks": 6,
+  "tasks_all_pass": 4,
+  "tasks_all_fail": 1,
+  "tasks_mixed": 1,
+  "per_level": {
+    "1": {
+      "pass": 4,
+      "scored": 4,
+      "pass_rate": 1.0
+    },
+    "2": {
+      "pass": 2,
+      "scored": 4,
+      "pass_rate": 0.5
+    },
+    "3": {
+      "pass": 3,
+      "scored": 4,
+      "pass_rate": 0.75
+    }
+  }
+}
