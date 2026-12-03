@@ -23,7 +23,7 @@ Vai do nhóm tự chia theo hai phần của lab:
 
 | STT | Họ và tên | MSSV | Vai |
 | --: | --------- | ---- | --- |
-|   1 | Đào Thị Ngọc Anh | 2A202603790 | Environment, verifier, dataset và README |
+|   1 | Đào Thị Ngọc Ánh | 2A202603790 | Environment, verifier, dataset và README |
 |   2 |           |      |     |
 |   3 |           |      |     |
 
@@ -43,7 +43,7 @@ Làm một mình nên phụ trách cả hai phần. Phần 1: [`countdown/env.py
 - **Verifier:** có đúng một dòng ANSWER; whitelist ký tự; parse bằng `ast` (không dùng `eval`), chỉ cho `+ - * /` hai ngôi trên số nguyên; đếm số theo multiset; tính bằng `Fraction` và so sánh bằng đúng.
 - **Ca đã thử lừa:** 15 ca (ghi thẳng số đích, ghép chữ số, dùng lại số, chèn code `len('a'*24)`, `**`, `//`, trừ một ngôi, số thực, rải nhiều ANSWER…). v0 (`eval`) bị lừa 10 ca, v1 (`eval` + `set`) vẫn bị lừa 6 ca. v2 chấm đúng 15/15 ca và 12.000 ca fuzz. Trong dữ liệu thật, model đã rải 8 dòng ANSWER trong một output (`1006|0`): v2 loại, v0 sẽ cho qua. Đã vá thêm: output bị cắt vì hết token luôn bị loại.
 - **Dataset:** `gemini-3.5-flash-lite` free tier, 60 task × 4 lượt = **240 lượt sinh, 203 PASS, 134 giữ**. Loại 106: 69 trùng biểu thức, 24 hết token trước khi trả lời, 6 dùng lại số, 5 sai giá trị, 2 nhiều dòng ANSWER.
-- Dùng AI coding assistant (Claude Code) để viết code và README. Đã ghi trong README.
+- Dùng AI coding assistant (Claude Code) để gợi ý viết code. Đã ghi trong README.
 
 ### Bằng chứng
 
