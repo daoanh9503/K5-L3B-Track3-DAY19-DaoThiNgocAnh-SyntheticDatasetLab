@@ -23,7 +23,7 @@ Vai do nhóm tự chia theo hai phần của lab:
 
 | STT | Họ và tên | MSSV | Vai |
 | --: | --------- | ---- | --- |
-|   1 | Đào Thị Ngọc Anh | _(điền MSSV)_ | Environment, verifier, dataset và README |
+|   1 | Đào Thị Ngọc Anh | 2A202603790 | Environment, verifier, dataset và README |
 |   2 |           |      |     |
 |   3 |           |      |     |
 
@@ -31,7 +31,7 @@ Vai do nhóm tự chia theo hai phần của lab:
 
 Mỗi thành viên tự viết một mục bên dưới (chép mẫu, đổi tiêu đề thành họ tên không dấu và MSSV, ví dụ `## NguyenVanAn-20241234`).
 
-## DaoThiNgocAnh-MSSV
+## DaoThiNgocAnh-2A202603790
 
 ### Phần việc phụ trách
 
