@@ -89,4 +89,4 @@ Baseline đoán biểu thức ngẫu nhiên (`data/raw_baseline.jsonl`): **0/240
 - Task không kiểm "có lời giải đẹp hơn" hay "dùng ít số nhất". Mọi lời giải đúng luật đều được giữ như nhau.
 - Phụ: `data/pilot_*` là lần chạy thử 12 lượt (6 task × 2, `max_tokens` 1024), **không** gộp vào dataset.
 
-_Dùng AI coding assistant (Claude Code) để viết code và README. Mọi số liệu trên do `filter.py` tính từ output thật của model._
+_Dùng AI coding assistant (Claude Code) để gợi ý code và viết nháp README sau đó có review và chỉnh sửa lại. Mọi số liệu trên do `filter.py` tính từ output thật của model._
